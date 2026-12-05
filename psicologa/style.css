@@ -446,12 +446,27 @@ a {
 .form select {
     appearance: none;
     -webkit-appearance: none;
-    cursor: pointer;
-    padding-right: 2.5rem;
+    -moz-appearance: none;
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: .7rem 2.5rem .7rem .8rem;
+    font: inherit;
+    line-height: 1.75;
     color: var(--cor-texto);
+    background-color: var(--cor-fundo-alt);
+    border: 1.5px solid var(--cor-borda);
+    border-radius: 8px;
+    cursor: pointer;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%2317365A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
     background-repeat: no-repeat;
     background-position: right 1rem center;
+    background-size: 12px 8px;
+}
+
+.form select:focus {
+    background-color: var(--cor-superficie);
 }
 
 .form select:invalid,
