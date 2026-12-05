@@ -35,7 +35,6 @@
     <div class="menu-overlay" hidden></div>
 
     <main id="conteudo">
-        <!-- HERO / APRESENTAÇÃO -->
         <section class="home secao" id="home">
             <div class="container home-grid">
                 <div class="home-texto reveal">
@@ -57,14 +56,12 @@
                         <a class="btn btn-outline" href="#sobre">Conheça o atendimento</a>
                     </div>
                 </div>
-                <!-- [SUBSTITUIR] Foto profissional -->
                 <div class="foto-placeholder reveal" role="img" aria-label="Espaço reservado para a foto profissional">
                     <span>[FOTO PROFISSIONAL]</span>
                 </div>
             </div>
         </section>
 
-        <!-- ATENDIMENTO -->
         <section class="sobre secao secao-alt" id="sobre">
             <div class="container estreito reveal">
                 <h2 class="titulo">Sobre meu <span>serviço</span></h2>
@@ -100,7 +97,6 @@
             </div>
         </section>
 
-        <!-- ESPECIALIZAÇÕES / ABORDAGEM -->
         <section class="secao" id="especialidades">
             <div class="container">
                 <h2 class="titulo"><span>Minhas</span> especializações</h2>
@@ -148,7 +144,6 @@
             </div>
         </section>
 
-        <!-- COMO FUNCIONA (placeholders) -->
         <section class="secao secao-alt" id="como-funciona">
             <div class="container">
                 <h2 class="titulo">Como funciona o <span>atendimento</span></h2>
@@ -172,7 +167,6 @@
             </div>
         </section>
 
-        <!-- FAQ (placeholders) -->
         <section class="secao" id="faq">
             <div class="container estreito">
                 <h2 class="titulo">Perguntas <span>frequentes</span></h2>
@@ -201,7 +195,6 @@
             </div>
         </section>
 
-        <!-- CONTATO -->
         <section class="secao secao-alt" id="contato">
             <div class="container estreito">
                 <h2 class="titulo">Entre em <span>contato</span></h2>
@@ -210,7 +203,7 @@
                     <a class="btn btn-outline" href="mailto:mariaresende1302@gmail.com">E-mail</a>
                 </div>
 
-                <form class="form" action="https://formspree.io/f/xyzjogrb" method="POST" autocomplete="on">
+                <form class="form" id="form-contato" action="https://formspree.io/f/xyzjogrb" method="POST" autocomplete="on">
                     <label for="nome">Nome</label>
                     <input id="nome" type="text" name="Nome" required>
 
@@ -221,20 +214,21 @@
                     <input id="telefone" type="tel" name="Telefone">
 
                     <label for="assunto">Como posso te ajudar?</label>
-                    <input id="assunto" list="opcoes" name="Assunto" placeholder="Escolha ou escreva uma opção">
-                    <datalist id="opcoes">
-                        <option value="Ansiedade"></option>
-                        <option value="Depressão"></option>
-                        <option value="Estresse"></option>
-                        <option value="Problemas familiares"></option>
-                        <option value="Autoconhecimento"></option>
-                    </datalist>
+                    <select id="assunto" name="Assunto">
+                        <option value="" selected>Selecione uma opção</option>
+                        <option value="Ansiedade">Ansiedade</option>
+                        <option value="Depressão">Depressão</option>
+                        <option value="Estresse">Estresse</option>
+                        <option value="Problemas familiares">Problemas familiares</option>
+                        <option value="Autoconhecimento">Autoconhecimento</option>
+                    </select>
 
                     <label for="msg">Sua mensagem</label>
                     <textarea id="msg" name="Mensagem" required></textarea>
 
                     <input type="hidden" name="_captcha" value="false">
                     <button type="submit" class="btn btn-bloco">Enviar</button>
+                    <p class="form-status" id="form-status" role="status" aria-live="polite" hidden></p>
                 </form>
             </div>
         </section>
@@ -275,7 +269,45 @@
                 if (e.key === 'Escape') setMenu(false);
             });
 
-            // Revelação discreta ao rolar (desligada com prefers-reduced-motion)
+            var form = document.getElementById('form-contato');
+            var status = document.getElementById('form-status');
+            if (form && window.fetch) {
+                form.addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    var btn = form.querySelector('button[type="submit"]');
+                    var rotulo = btn.textContent;
+                    btn.disabled = true;
+                    btn.textContent = 'Enviando...';
+                    status.hidden = true;
+                    status.className = 'form-status';
+
+                    function mostrar(ok, msg) {
+                        status.textContent = msg;
+                        status.classList.add(ok ? 'ok' : 'erro');
+                        status.hidden = false;
+                        status.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+                    }
+
+                    fetch(form.action, {
+                        method: 'POST',
+                        body: new FormData(form),
+                        headers: { 'Accept': 'application/json' }
+                    }).then(function (res) {
+                        if (res.ok) {
+                            form.reset();
+                            mostrar(true, 'Mensagem enviada com sucesso! Retornarei seu contato em breve.');
+                        } else {
+                            mostrar(false, 'Não foi possível enviar agora. Tente novamente ou fale comigo pelo WhatsApp.');
+                        }
+                    }).catch(function () {
+                        mostrar(false, 'Falha na conexão. Verifique sua internet e tente novamente.');
+                    }).then(function () {
+                        btn.disabled = false;
+                        btn.textContent = rotulo;
+                    });
+                });
+            }
+
             var items = document.querySelectorAll('.reveal');
             var reduz = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
             if (reduz || !('IntersectionObserver' in window)) {
