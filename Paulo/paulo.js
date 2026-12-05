@@ -1,4 +1,3 @@
-/* Site do corretor Paulo — comportamento (JS puro, sem dependências). */
 (function () {
     'use strict';
 
@@ -8,7 +7,6 @@
     var TIPOS = { apartamento: 'Apartamento', casa: 'Casa', terreno: 'Terreno' };
     var IMOVEIS = window.IMOVEIS || [];
 
-    /* ---------- utilitários ---------- */
     function brl(n) { return 'R$ ' + n.toLocaleString('pt-BR'); }
     function esc(s) {
         return String(s).replace(/[&<>"']/g, function (c) {
@@ -24,7 +22,6 @@
     function $(sel, root) { return (root || document).querySelector(sel); }
     function $$(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
 
-    /* ---------- favoritos (localStorage com fallback em memória) ---------- */
     var favState = (function () {
         try {
             var v = JSON.parse(localStorage.getItem(FAV_KEY));
@@ -33,7 +30,7 @@
     })();
 
     function favSave() {
-        try { localStorage.setItem(FAV_KEY, JSON.stringify(favState)); } catch (e) { /* sem persistência */ }
+        try { localStorage.setItem(FAV_KEY, JSON.stringify(favState)); } catch (e) { }
     }
     function isFav(id) { return favState.indexOf(id) !== -1; }
     function toggleFav(id) {
@@ -58,7 +55,6 @@
         if (btn) toggleFav(Number(btn.getAttribute('data-fav')));
     });
 
-    /* ---------- card de imóvel ---------- */
     function cardHTML(i) {
         var url = 'imovel.html?id=' + i.id;
         var on = isFav(i.id);
@@ -80,7 +76,6 @@
             '</div></article>';
     }
 
-    /* ---------- menu mobile ---------- */
     function initMenu() {
         var toggle = $('#menu-toggle'), nav = $('#nav');
         if (!toggle || !nav) return;
@@ -95,7 +90,6 @@
         document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
     }
 
-    /* ---------- home: destaques + catálogo com filtros ---------- */
     function initHome() {
         var results = $('#resultados');
         if (!results) return;
@@ -113,7 +107,6 @@
         };
         var count = $('#contagem'), hint = $('#f-hint');
 
-        // bairros disponíveis nos dados
         var bairros = IMOVEIS.map(function (i) { return i.bairro; })
             .filter(function (b, idx, arr) { return b && arr.indexOf(b) === idx; })
             .sort(function (a, b) { return a.localeCompare(b, 'pt-BR'); });
@@ -168,11 +161,9 @@
         results.addEventListener('click', function (e) { if (e.target.closest('[data-clear]')) clear(); });
         document.addEventListener('favschange', function () { if (f.favs.checked) render(); });
 
-        // filtros recolhidos no mobile
         var box = $('#filtros');
         if (box && window.matchMedia('(max-width: 860px)').matches) box.removeAttribute('open');
 
-        // link "Favoritos" do cabeçalho abre o catálogo já filtrado
         $$('[data-open-favs]').forEach(function (a) {
             a.addEventListener('click', function () { f.favs.checked = true; if (box) box.setAttribute('open', ''); render(); });
         });
@@ -180,7 +171,6 @@
         render();
     }
 
-    /* ---------- página do imóvel ---------- */
     function initDetail() {
         var root = $('#detalhe');
         if (!root) return;
@@ -258,7 +248,6 @@
         syncFavUI();
     }
 
-    /* ---------- formulário "Anuncie seu imóvel" ---------- */
     function initForm() {
         var form = $('#form-anuncio');
         if (!form) return;
@@ -288,7 +277,6 @@
         });
     }
 
-    /* ---------- init ---------- */
     document.addEventListener('DOMContentLoaded', function () {
         initMenu();
         initHome();
