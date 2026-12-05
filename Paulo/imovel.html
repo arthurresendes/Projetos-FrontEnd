@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Imóvel | Paulo Henrique da Silva</title>
+    <meta name="description" content="Detalhes do imóvel com Paulo Henrique da Silva, corretor de imóveis.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Imóvel | Paulo Henrique da Silva">
+    <meta property="og:image" content="Imagens/paulo-img.jpg">
+    <meta property="og:locale" content="pt_BR">
+    <meta name="theme-color" content="#1f2a37">
+    <link rel="shortcut icon" href="Imagens/logo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="paulo.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+    <header class="site-header">
+        <div class="container">
+            <a class="brand" href="index.html" aria-label="Paulo Henrique da Silva — início">
+                <img src="Imagens/logo.png" alt="" width="48" height="48">
+                <span>Paulo Henrique<small>Corretor de Imóveis</small></span>
+            </a>
+            <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav"
+                aria-label="Abrir menu"><i class="bi bi-list" aria-hidden="true"></i></button>
+            <nav class="nav" id="nav" aria-label="Principal">
+                <a href="index.html#inicio">Início</a>
+                <a href="index.html#imoveis">Imóveis</a>
+                <a href="index.html#sobre">Sobre</a>
+                <a href="index.html#anuncie">Anuncie seu imóvel</a>
+                <a class="btn btn--primary" href="index.html#contato">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo" class="container">
+        <nav class="crumbs" aria-label="Você está em"><a href="index.html">Início</a> / <a
+                href="index.html#imoveis">Imóveis</a> / <span>Detalhes</span></nav>
+        <div class="detail" id="detalhe"><p>Carregando imóvel…</p></div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p class="footer__legal" style="border:0;padding:0;margin:0">© <span class="year">2026</span> Paulo Henrique
+                da Silva · CRECI <span class="ph">[PREENCHER CRECI]</span>. Imagens ilustrativas. Valores e
+                disponibilidade sujeitos a confirmação.</p>
+        </div>
+    </footer>
+
+    <script src="imoveis.js"></script>
+    <script src="paulo.js"></script>
+</body>
+
+</html>
