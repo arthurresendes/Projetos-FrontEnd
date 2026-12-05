@@ -1,16 +1,3 @@
-/*
- * Dados dos imóveis do site do Paulo.
- *
- * Origem: array `imoveis` que estava embutido no index.html original (ids 1 a 6)
- * e os três imóveis do carrossel original (ids 7 a 9, marcados com destaque: true).
- * Os valores originais foram preservados; apenas foram estruturados aqui.
- *
- * ATENÇÃO: todos os registros são EXEMPLOS ILUSTRATIVOS (exemplo: true).
- * Substitua por imóveis reais, com autorização do proprietário, antes de publicar.
- * Campos ausentes ficam como null e a interface trata a ausência.
- *
- * `imagem` guarda a URL base da foto (sem parâmetros); o tamanho é definido no site.
- */
 window.IMOVEIS = [
   {
     id: 1,
@@ -90,7 +77,6 @@ window.IMOVEIS = [
     imagem: "https://images.unsplash.com/photo-1472289065660-ca3b3040534c",
     exemplo: true
   },
-  // Imóveis que estavam no carrossel "Imóveis em Destaque" do index.html original.
   {
     id: 7,
     nome: "Apartamento Vila Mariana",
