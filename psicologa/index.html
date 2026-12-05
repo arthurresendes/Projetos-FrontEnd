@@ -3,276 +3,296 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
         content="Página oficial da psicóloga Maria Resende, com serviços de psicoterapia, psicologia clínica e organizacional.">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="shortcut icon" href="psicologo.png" type="image/x-icon">
     <link rel="stylesheet" href="style.css">
     <title>Psicóloga Maria Resende</title>
 </head>
 
 <body>
-    <header>
-        <nav>
-            <img src="psicologo.png" alt="Logo" class="img1">
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-            <div class="menu-toggle" tabindex="0" aria-label="Abrir menu" onclick="toggleMenu()"
-                onkeypress="if(event.key==='Enter'){toggleMenu();}">&#9776;</div>
+    <header class="topo">
+        <nav class="nav container" aria-label="Navegação principal">
+            <a href="#home" class="marca">
+                <span class="marca-nome">Maria Resende</span>
+                <span class="marca-sub">Psicóloga · CRP 83031/SP</span>
+            </a>
 
-            <ul class="nav-links">
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+
+            <ul class="nav-links" id="menu">
                 <li><a href="#home">Início</a></li>
-                <li><a href="#sobre">Serviço</a></li>
-                <li><a href="#especialidade">Especializações</a></li>
-                <li><a href="#depoimento">Depoimentos</a></li>
-                <li><a href="#contato">Contato</a></li>
+                <li><a href="#sobre">Atendimento</a></li>
+                <li><a href="#especialidades">Especializações</a></li>
+                <li><a href="#como-funciona">Como funciona</a></li>
+                <li><a href="#faq">Dúvidas</a></li>
+                <li><a href="#contato" class="btn btn-sm">Contato</a></li>
             </ul>
         </nav>
-        <div class="menu-overlay" onclick="closeMenu()" tabindex="-1"></div>
     </header>
+    <div class="menu-overlay" hidden></div>
 
-    <main>
-        <div>
-            <h1 class="titulo">Bem-<span>Vindo</span></h1>
-        </div>
-        <hr>
-
-        <section class="home" id="home">
-            <img src="psicologo.png" alt="Maria Jacenilde" class="img2"
-                alt="Foto da psicóloga Maria Jacenilde Vieira Resende">
-            <div class="inicio">
-                <h1 class="titulo">Psicóloga <span>Maria Resende </span> </h1>
-                <p>Olá, sou Maria Resende, psicóloga clínica (CRP 83031/SP) com mais de 20 anos de experiência ajudando
-                    pessoas a superarem traumas, lidarem com os desafios do cotidiano e fortalecerem sua saúde
-                    emocional.</p>
-                <p>
-                    Sou especializada em Terapia Cognitivo-Comportamental, Programação Neurolinguística e
-                    Psicopedagogia, e realizo atendimentos particulares e online voltados para adultos que buscam alívio
-                    para o sofrimento psicológico e mais equilíbrio em suas vidas.
-                </p>
-                <p>
-                    Além da minha atuação profissional, sou casada, mãe de dois filhos e madrasta de dois enteados. Nos
-                    fins de semana, dedico meu tempo à família, amigos e atividades sociais e religiosas, cultivando
-                    sempre a gratidão em minha rotina.
-                </p>
-                <p>
-                    Se você está buscando um espaço acolhedor para cuidar da sua saúde mental, estou aqui para caminhar
-                    ao seu lado.
-                </p>
+    <main id="conteudo">
+        <!-- HERO / APRESENTAÇÃO -->
+        <section class="home secao" id="home">
+            <div class="container home-grid">
+                <div class="home-texto reveal">
+                    <p class="eyebrow">Psicóloga clínica · CRP 83031/SP</p>
+                    <h1 class="titulo">Psicóloga <span>Maria Resende</span></h1>
+                    <p>Olá, sou Maria Resende, psicóloga clínica (CRP 83031/SP) com mais de 20 anos de experiência
+                        ajudando pessoas a superarem traumas, lidarem com os desafios do cotidiano e fortalecerem sua
+                        saúde emocional.</p>
+                    <p>Sou especializada em Terapia Cognitivo-Comportamental, Programação Neurolinguística e
+                        Psicopedagogia, e realizo atendimentos particulares e online voltados para adultos que buscam
+                        alívio para o sofrimento psicológico e mais equilíbrio em suas vidas.</p>
+                    <p>Além da minha atuação profissional, sou casada, mãe de dois filhos e madrasta de dois enteados.
+                        Nos fins de semana, dedico meu tempo à família, amigos e atividades sociais e religiosas,
+                        cultivando sempre a gratidão em minha rotina.</p>
+                    <p>Se você está buscando um espaço acolhedor para cuidar da sua saúde mental, estou aqui para
+                        caminhar ao seu lado.</p>
+                    <div class="acoes">
+                        <a class="btn" href="#contato">Agendar conversa</a>
+                        <a class="btn btn-outline" href="#sobre">Conheça o atendimento</a>
+                    </div>
+                </div>
+                <!-- [SUBSTITUIR] Foto profissional -->
+                <div class="foto-placeholder reveal" role="img" aria-label="Espaço reservado para a foto profissional">
+                    <span>[FOTO PROFISSIONAL]</span>
+                </div>
             </div>
         </section>
 
-        <section class="sobre" id="sobre">
-            <div class="sobre2">
-                <h1 class="titulo">Sobre meu <span>serviço</span></h1>
-                <p class="psobre">Ofereço atendimentos individuais e online para adolescentes, adultos, casais,
-                    familiares e pessoas da
-                    melhor idade. Com abordagens terapêuticas personalizadas, meu foco é proporcionar um acompanhamento
-                    psicológico que atenda às suas necessidades específicas, criando um ambiente de confiança onde você
-                    se sinta à vontade para falar sobre tudo o que desejar e precisar.
-                </p>
-                <p class="psobre">
-                    Buscar ajuda psicológica é um ato de coragem e cuidado consigo mesmo. Seja para lidar com ansiedade,
-                    depressão, dificuldades nos relacionamentos ou simplesmente para entender melhor suas emoções, estou
-                    aqui para ajudar você a encontrar equilíbrio e bem-estar
-                </p>
-                <p class="psobre">
-                    Se você quer dar o próximo passo em direção ao seu bem-estar, entre em contato para agendar sua
+        <!-- ATENDIMENTO -->
+        <section class="sobre secao secao-alt" id="sobre">
+            <div class="container estreito reveal">
+                <h2 class="titulo">Sobre meu <span>serviço</span></h2>
+                <p>Ofereço atendimentos individuais e online para adolescentes, adultos, casais, familiares e pessoas
+                    da melhor idade. Com abordagens terapêuticas personalizadas, meu foco é proporcionar um
+                    acompanhamento psicológico que atenda às suas necessidades específicas, criando um ambiente de
+                    confiança onde você se sinta à vontade para falar sobre tudo o que desejar e precisar.</p>
+                <p>Buscar ajuda psicológica é um ato de coragem e cuidado consigo mesmo. Seja para lidar com ansiedade,
+                    depressão, dificuldades nos relacionamentos ou simplesmente para entender melhor suas emoções,
+                    estou aqui para ajudar você a encontrar equilíbrio e bem-estar.</p>
+                <p>Se você quer dar o próximo passo em direção ao seu bem-estar, entre em contato para agendar sua
                     consulta. O atendimento é realizado com respeito, sigilo e dedicação, garantindo que você sinta
-                    acolhimento em cada etapa do processo.
-                </p>
-                <br>
-                <div class="botoes-sobre">
-                    <button>
-                        <a href="mailto:mariaresende1302@gmail.com">
-                            <p>E-mail
-                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
-                                    class="bi bi-envelope-paper" viewBox="0 0 16 16">
-                                    <path
-                                        d="M4 0a2 2 0 0 0-2 2v1.133l-.941.502A2 2 0 0 0 0 5.4V14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V5.4a2 2 0 0 0-1.059-1.765L14 3.133V2a2 2 0 0 0-2-2zm10 4.267.47.25A1 1 0 0 1 15 5.4v.817l-1 .6zm-1 3.15-3.75 2.25L8 8.917l-1.25.75L3 7.417V2a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1zm-11-.6-1-.6V5.4a1 1 0 0 1 .53-.882L2 4.267zm13 .566v5.734l-4.778-2.867zm-.035 6.88A1 1 0 0 1 14 15H2a1 1 0 0 1-.965-.738L8 10.083zM1 13.116V7.383l4.778 2.867L1 13.117Z" />
-                                </svg>
-                            </p>
-                        </a>
-                    </button>
-                    <button>
-                        <a href="https://wa.me/5511959925699" target="_blank">
-                            <p>Whatsapp
-                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
-                                    class="bi bi-whatsapp" viewBox="0 0 16 16">
-                                    <path
-                                        d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232" />
-                                </svg>
-                            </p>
-                        </a>
-                    </button>
+                    acolhimento em cada etapa do processo.</p>
+
+                <dl class="ficha">
+                    <div>
+                        <dt>Registro profissional</dt>
+                        <dd>CRP 83031/SP</dd>
+                    </div>
+                    <div>
+                        <dt>Formação acadêmica</dt>
+                        <dd class="pendente">[PREENCHER FORMAÇÃO ACADÊMICA]</dd>
+                    </div>
+                    <div>
+                        <dt>Modalidades</dt>
+                        <dd>Presencial e online</dd>
+                    </div>
+                    <div>
+                        <dt>Endereço</dt>
+                        <dd class="pendente">[PREENCHER ENDEREÇO]</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- ESPECIALIZAÇÕES / ABORDAGEM -->
+        <section class="secao" id="especialidades">
+            <div class="container">
+                <h2 class="titulo"><span>Minhas</span> especializações</h2>
+                <div class="cards">
+                    <article class="card reveal">
+                        <h3>Terapia Cognitivo-Comportamental</h3>
+                        <p>A Terapia Cognitivo-Comportamental é uma das abordagens mais eficazes e utilizadas
+                            atualmente na psicologia clínica. Seu foco está na relação entre pensamentos, emoções e
+                            comportamentos. Muitas vezes, padrões de pensamento distorcidos influenciam negativamente
+                            nossa forma de agir e sentir. A TCC busca identificar esses padrões automáticos,
+                            compreender sua origem e reestruturá-los de maneira mais racional e funcional.</p>
+                        <p>Durante o processo terapêutico, o paciente aprende a reconhecer suas crenças disfuncionais,
+                            desenvolver novas formas de interpretar os acontecimentos e aplicar estratégias práticas
+                            para lidar com situações difíceis. A abordagem é indicada para tratar diversos
+                            transtornos, como ansiedade, depressão, compulsões, entre outros, promovendo autonomia
+                            emocional, autoestima e qualidade de vida.</p>
+                    </article>
+                    <article class="card reveal">
+                        <h3>Programação Neurolinguística</h3>
+                        <p>A Programação Neurolinguística é uma metodologia voltada para o desenvolvimento pessoal e
+                            profissional. Ela parte do entendimento de que nossos pensamentos (neuro), linguagem
+                            (linguística) e comportamentos (programação) estão interligados e moldam nossa percepção
+                            do mundo. Através da PNL, é possível identificar padrões mentais que limitam nosso
+                            crescimento e substituí-los por padrões mais produtivos e positivos.</p>
+                        <p>Na prática terapêutica, a PNL é usada para melhorar a comunicação interna e externa,
+                            fortalecer a autoestima, ressignificar experiências negativas e ampliar o autoconhecimento.
+                            Com técnicas simples e eficazes, o paciente aprende a acessar seus recursos internos,
+                            gerenciar melhor suas emoções e construir novos caminhos para alcançar seus objetivos de
+                            forma consciente e assertiva.</p>
+                    </article>
+                    <article class="card reveal">
+                        <h3>Psicopedagogia</h3>
+                        <p>A Psicopedagogia une os conhecimentos da psicologia e da pedagogia para compreender e
+                            intervir nas dificuldades de aprendizagem. Seu olhar é sensível às questões cognitivas,
+                            emocionais e sociais que podem interferir no processo de aprender. Ela considera não
+                            apenas o conteúdo escolar, mas também os sentimentos, a história de vida, a relação com o
+                            ambiente e a forma como a pessoa se percebe em seu processo de desenvolvimento.</p>
+                        <p>No consultório, o trabalho psicopedagógico é voltado para ajudar o indivíduo a superar
+                            bloqueios, organizar melhor seus estudos, recuperar a autoconfiança e redescobrir o prazer
+                            de aprender. É uma abordagem valiosa para adolescentes e adultos que enfrentam desafios
+                            escolares, acadêmicos ou profissionais, oferecendo estratégias que respeitam o ritmo e a
+                            singularidade de cada pessoa.</p>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <section class="psicologia" id="especialidade">
-            <h1 class="titulo"><span>Minhas</span> especializações</h1>
-            <div class="especialidade">
-                <div class="servicos">
-                    <h1 class="psico">Terapia Cognitivo-Comportamental </h1>
-                    <p>
-                        A Terapia Cognitivo-Comportamental é uma das abordagens mais eficazes e utilizadas atualmente na
-                        psicologia clínica. Seu foco está na relação entre pensamentos, emoções e comportamentos. Muitas
-                        vezes, padrões de pensamento distorcidos influenciam negativamente nossa forma de agir e sentir.
-                        A TCC busca
-                        identificar esses padrões automáticos, compreender sua origem e reestruturá-los de maneira mais
-                        racional e funcional.
-                    </p>
-                    <p>
-                        Durante o processo terapêutico, o paciente aprende a reconhecer suas crenças disfuncionais,
-                        desenvolver novas formas de interpretar os acontecimentos e aplicar estratégias práticas para
-                        lidar com situações difíceis. A abordagem é indicada para tratar diversos transtornos, como
-                        ansiedade, depressão, compulsões, entre outros, promovendo autonomia emocional,
-                        autoestima e qualidade de vida.
-                    </p>
-                </div>
-                <div class="servicos">
-                    <h1 class="psico">Programação Neurolinguística</h1>
-                    <p>
-                        A Programação Neurolinguística é uma metodologia voltada para o desenvolvimento pessoal e
-                        profissional. Ela parte do entendimento de que nossos pensamentos (neuro), linguagem
-                        (linguística) e comportamentos (programação) estão interligados e moldam nossa percepção do
-                        mundo. Através da PNL, é possível identificar padrões mentais que limitam nosso crescimento e
-                        substituí-los por padrões mais produtivos e positivos.
-                    </p>
-                    <p>
-                        Na prática terapêutica, a PNL é usada para melhorar a comunicação interna e externa, fortalecer
-                        a autoestima, ressignificar experiências negativas e ampliar o autoconhecimento. Com técnicas
-                        simples e eficazes, o paciente aprende a acessar seus recursos internos, gerenciar melhor suas
-                        emoções e construir novos caminhos para alcançar seus objetivos de forma consciente e assertiva.
-                    </p>
-                </div>
-                <div class="servicos">
-                    <h1 class="psico">Psicopedagogia</h1>
-                    <p>
-                        A Psicopedagogia une os conhecimentos da psicologia e da pedagogia para compreender e intervir
-                        nas dificuldades de aprendizagem. Seu olhar é sensível às questões cognitivas, emocionais e
-                        sociais que podem interferir no processo de aprender. Ela considera não apenas o conteúdo
-                        escolar, mas também os sentimentos, a história de vida, a relação com o ambiente e a forma como
-                        a pessoa se percebe em seu processo de desenvolvimento.
-                    </p>
-                    <p>
-                        No consultório, o trabalho psicopedagógico é voltado para ajudar o indivíduo a superar
-                        bloqueios, organizar melhor seus estudos, recuperar a autoconfiança e redescobrir o prazer de
-                        aprender. É uma abordagem valiosa para adolescentes e adultos que enfrentam desafios escolares,
-                        acadêmicos ou profissionais, oferecendo estratégias que respeitam o ritmo e a singularidade de
-                        cada pessoa.
+        <!-- COMO FUNCIONA (placeholders) -->
+        <section class="secao secao-alt" id="como-funciona">
+            <div class="container">
+                <h2 class="titulo">Como funciona o <span>atendimento</span></h2>
+                <ol class="passos">
+                    <li class="reveal">
+                        <h3 class="pendente">[PREENCHER ETAPA 1]</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                            labore et dolore magna aliqua.</p>
+                    </li>
+                    <li class="reveal">
+                        <h3 class="pendente">[PREENCHER ETAPA 2]</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                            labore et dolore magna aliqua.</p>
+                    </li>
+                    <li class="reveal">
+                        <h3 class="pendente">[PREENCHER ETAPA 3]</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                            labore et dolore magna aliqua.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
 
-                    </p>
+        <!-- FAQ (placeholders) -->
+        <section class="secao" id="faq">
+            <div class="container estreito">
+                <h2 class="titulo">Perguntas <span>frequentes</span></h2>
+                <div class="faq">
+                    <details>
+                        <summary class="pendente">[PREENCHER PERGUNTA 1]</summary>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.</p>
+                    </details>
+                    <details>
+                        <summary class="pendente">[PREENCHER PERGUNTA 2]</summary>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.</p>
+                    </details>
+                    <details>
+                        <summary class="pendente">[PREENCHER PERGUNTA 3]</summary>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.</p>
+                    </details>
+                    <details>
+                        <summary class="pendente">[PREENCHER PERGUNTA 4]</summary>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.</p>
+                    </details>
                 </div>
             </div>
         </section>
 
-        <section class="contato" id="contato">
-    <div class="contatos">
-        <h1 class="contato">Entre em <span>contato</span></h1>
-        <hr>
-    </div>
-    <div class="forms">
-        <form action="https://formspree.io/f/xyzjogrb" method="POST" autocomplete="on">
-            <input type="text" name="Nome" required placeholder="Nome:" class="input"><br>
-            <input type="email" name="Email" required placeholder="E-mail:" class="input"><br>
-            <input type="tel" name="Telefone" placeholder="Telefone (opcional):" class="input">
-            <input list="opcoes" name="Assunto" class="input" placeholder="Escolha sua opção para eu te ajudar">
-            <datalist id="opcoes">
-                <option value="Ansiedade"></option>
-                <option value="Depressão"></option>
-                <option value="Estresse"></option>
-                <option value="Problemas familiares"></option>
-                <option value="Autoconhecimento"></option>
-            </datalist><br>
-            <textarea name="Mensagem" id="msg" placeholder="Sua mensagem:" class="textarea" required></textarea><br>
-            <input type="hidden" name="_captcha" value="false">
-            <input type="submit" value="ENVIAR" class="enviar">
-        </form>
-    </div>
-</section>
+        <!-- CONTATO -->
+        <section class="secao secao-alt" id="contato">
+            <div class="container estreito">
+                <h2 class="titulo">Entre em <span>contato</span></h2>
+                <div class="acoes acoes-centro">
+                    <a class="btn" href="https://wa.me/5511959925699" target="_blank" rel="noopener">WhatsApp</a>
+                    <a class="btn btn-outline" href="mailto:mariaresende1302@gmail.com">E-mail</a>
+                </div>
 
-        <footer class="rodape">
-            <h3>&copy; Todos os direitos reservados </h3>
-            <h3>
-                <a href="mailto:mariaresende1302@gmail.com">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="30" fill="currentColor"
-                        class="bi bi-envelope-at" viewBox="0 0 16 16">
-                        <path
-                            d="M2 2a2 2 0 0 0-2 2v8.01A2 2 0 0 0 2 14h5.5a.5.5 0 0 0 0-1H2a1 1 0 0 1-.966-.741l5.64-3.471L8 9.583l7-4.2V8.5a.5.5 0 0 0 1 0V4a2 2 0 0 0-2-2zm3.708 6.208L1 11.105V5.383zM1 4.217V4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v.217l-7 4.2z" />
-                        <path
-                            d="M14.247 14.269c1.01 0 1.587-.857 1.587-2.025v-.21C15.834 10.43 14.64 9 12.52 9h-.035C10.42 9 9 10.36 9 12.432v.214C9 14.82 10.438 16 12.358 16h.044c.594 0 1.018-.074 1.237-.175v-.73c-.245.11-.673.18-1.18.18h-.044c-1.334 0-2.571-.788-2.571-2.655v-.157c0-1.657 1.058-2.724 2.64-2.724h.04c1.535 0 2.484 1.05 2.484 2.326v.118c0 .975-.324 1.39-.639 1.39-.232 0-.41-.148-.41-.42v-2.19h-.906v.569h-.03c-.084-.298-.368-.63-.954-.63-.778 0-1.259.555-1.259 1.4v.528c0 .892.49 1.434 1.26 1.434.471 0 .896-.227 1.014-.643h.043c.118.42.617.648 1.12.648m-2.453-1.588v-.227c0-.546.227-.791.573-.791.297 0 .572.192.572.708v.367c0 .573-.253.744-.564.744-.354 0-.581-.215-.581-.8Z" />
-                    </svg>
-                </a>
-                <a href="https://wa.me/5511959925699" target="_blank">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="30" fill="currentColor"
-                        class="bi bi-whatsapp" viewBox="0 0 16 16">
-                        <path
-                            d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232" />
-                    </svg>
-                </a>
-            </h3>
-        </footer>
+                <form class="form" action="https://formspree.io/f/xyzjogrb" method="POST" autocomplete="on">
+                    <label for="nome">Nome</label>
+                    <input id="nome" type="text" name="Nome" required>
+
+                    <label for="email">E-mail</label>
+                    <input id="email" type="email" name="Email" required>
+
+                    <label for="telefone">Telefone (opcional)</label>
+                    <input id="telefone" type="tel" name="Telefone">
+
+                    <label for="assunto">Como posso te ajudar?</label>
+                    <input id="assunto" list="opcoes" name="Assunto" placeholder="Escolha ou escreva uma opção">
+                    <datalist id="opcoes">
+                        <option value="Ansiedade"></option>
+                        <option value="Depressão"></option>
+                        <option value="Estresse"></option>
+                        <option value="Problemas familiares"></option>
+                        <option value="Autoconhecimento"></option>
+                    </datalist>
+
+                    <label for="msg">Sua mensagem</label>
+                    <textarea id="msg" name="Mensagem" required></textarea>
+
+                    <input type="hidden" name="_captcha" value="false">
+                    <button type="submit" class="btn btn-bloco">Enviar</button>
+                </form>
+            </div>
+        </section>
     </main>
-    <script src="https://unpkg.com/scrollreveal"></script>
-    <script>
-        // Menu overlay
-        function toggleMenu() {
-            const navLinks = document.querySelector('.nav-links');
-            const overlay = document.querySelector('.menu-overlay');
-            navLinks.classList.toggle('active');
-            overlay.classList.toggle('show');
-        }
-        function closeMenu() {
-            document.querySelector('.nav-links').classList.remove('active');
-            document.querySelector('.menu-overlay').classList.remove('show');
-        }
-        // Fecha o menu ao clicar em um link do menu
-        document.addEventListener('DOMContentLoaded', function () {
-            document.querySelectorAll('.nav-links a').forEach(function (link) {
-                link.addEventListener('click', closeMenu);
-            });
-        });
 
-        // ScrollReveal
-        window.revelar = ScrollReveal({ reset: false });
-        revelar.reveal('.titulo', {
-            duration: 1800,
-            distance: '90px'
-        });
-        revelar.reveal('.img2', {
-            duration: 1500,
-            distance: '90px',
-            origin: 'left',
-            delay: 500
-        });
-        revelar.reveal('.inicio', {
-            duration: 1800,
-            distance: '90px',
-            origin: 'top',
-            delay: 500
-        });
-        revelar.reveal('.sobre2', {
-            duration: 2000,
-            distance: '90px',
-            delay: 500,
-            origin: 'bottom'
-        });
-        revelar.reveal('.video', {
-            duration: 2000,
-            distance: '90px',
-            delay: 700,
-            origin: 'top'
-        });
-        revelar.reveal('.servicos', {
-            duration: 2000,
-            distance: '90px',
-            interval: 500
-        });
-        revelar.reveal('.forms', {
-            duration: 2000,
-            distance: '90px',
-            delay: 500
-        });
+    <footer class="rodape">
+        <div class="container rodape-grid">
+            <p>&copy; Maria Resende · Psicóloga · CRP 83031/SP</p>
+            <ul>
+                <li><a href="#home">Início</a></li>
+                <li><a href="#especialidades">Especializações</a></li>
+                <li><a href="#faq">Dúvidas</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <p class="pendente">[PREENCHER ENDEREÇO]</p>
+        </div>
+    </footer>
+
+    <script>
+        (function () {
+            var toggle = document.querySelector('.menu-toggle');
+            var menu = document.getElementById('menu');
+            var overlay = document.querySelector('.menu-overlay');
+
+            function setMenu(open) {
+                menu.classList.toggle('active', open);
+                overlay.hidden = !open;
+                toggle.setAttribute('aria-expanded', String(open));
+            }
+            toggle.addEventListener('click', function () {
+                setMenu(!menu.classList.contains('active'));
+            });
+            overlay.addEventListener('click', function () { setMenu(false); });
+            menu.querySelectorAll('a').forEach(function (a) {
+                a.addEventListener('click', function () { setMenu(false); });
+            });
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape') setMenu(false);
+            });
+
+            // Revelação discreta ao rolar (desligada com prefers-reduced-motion)
+            var items = document.querySelectorAll('.reveal');
+            var reduz = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            if (reduz || !('IntersectionObserver' in window)) {
+                items.forEach(function (el) { el.classList.add('visivel'); });
+                return;
+            }
+            document.documentElement.classList.add('js');
+            var io = new IntersectionObserver(function (entries) {
+                entries.forEach(function (en) {
+                    if (en.isIntersecting) {
+                        en.target.classList.add('visivel');
+                        io.unobserve(en.target);
+                    }
+                });
+            }, { threshold: 0.12 });
+            items.forEach(function (el) { io.observe(el); });
+        })();
     </script>
 </body>
 
