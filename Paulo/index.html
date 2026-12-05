@@ -3,52 +3,185 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>Projeto Paulo</title>
-    <link rel="shortcut icon" href="Imagens/logo.png" type="image/x-icon">
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css"
-        integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css"
-        integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Paulo Henrique da Silva | Corretor de Imóveis</title>
+    <meta name="description"
+        content="Paulo Henrique da Silva, corretor de imóveis com mais de 10 anos de experiência. Atendimento personalizado para comprar, vender ou anunciar seu imóvel.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Paulo Henrique da Silva | Corretor de Imóveis">
+    <meta property="og:description"
+        content="Atendimento personalizado para encontrar o imóvel certo para você e sua família.">
+    <meta property="og:image" content="Imagens/paulo-img.jpg">
+    <meta property="og:locale" content="pt_BR">
+    <meta name="theme-color" content="#1f2a37">
+    <link rel="shortcut icon" href="Imagens/logo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="paulo.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "RealEstateAgent",
+        "name": "Paulo Henrique da Silva",
+        "description": "Corretor de imóveis com mais de 10 anos de experiência.",
+        "telephone": "+55 11 98975-3945",
+        "image": "Imagens/paulo-img.jpg"
+    }
+    </script>
 </head>
 
 <body>
-    <header class="header-bg">
-        <div class="navbar">
-            <a href="index.html">
-                <img src="imagens/logo.png" alt="Logo" class="logo">
+    <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+    <header class="site-header">
+        <div class="container">
+            <a class="brand" href="index.html" aria-label="Paulo Henrique da Silva — início">
+                <img src="Imagens/logo.png" alt="" width="48" height="48">
+                <span>Paulo Henrique<small>Corretor de Imóveis</small></span>
             </a>
-            <div class="hamburger" id="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-            <ul class="nav-menu" id="nav-menu">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#servicos">Serviços</a></li>
-                <li><a href="#imoveis">Imóveis</a></li>
-                <li>
-                    <a href="https://wa.me/5511989753945" target="_blank" class="btn-contato-top">Contato</a>
-                </li>
-            </ul>
-        </div>
-        <div class="header-content">
-            <div class="header-text">
-                <h2>Difícil achar a casa dos seus sonhos?</h2>
-                <h3>Aqui tudo é possível</h3>
-                <a href="https://wa.me/5511989753945" target="_blank" class="btn-whatsapp">
-                    ENTRE EM CONTATO
-                </a>
-            </div>
+            <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav"
+                aria-label="Abrir menu"><i class="bi bi-list" aria-hidden="true"></i></button>
+            <nav class="nav" id="nav" aria-label="Principal">
+                <a href="#inicio">Início</a>
+                <a href="#imoveis">Imóveis</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#anuncie">Anuncie seu imóvel</a>
+                <a href="#imoveis" class="fav-link" data-open-favs><i class="bi bi-heart" aria-hidden="true"></i>
+                    Favoritos (<span class="fav-count">0</span>)</a>
+                <a class="btn btn--primary" href="#contato">Contato</a>
+            </nav>
         </div>
     </header>
 
-    <main>
-        <section class="apresentacao">
-            <h1>Quem sou eu?</h1>
-            <div class="separacao">
-                <div class="separacao-conteudo">
+    <main id="conteudo">
+        <!-- Hero -->
+        <section class="hero" id="inicio">
+            <div class="container hero__grid">
+                <div>
+                    <span class="eyebrow">Consultoria de imóveis</span>
+                    <h1>Difícil achar a casa dos seus sonhos?</h1>
+                    <p class="hero__sub">Aqui tudo é possível.</p>
+                    <p class="hero__text">Atendimento próximo e transparente, do primeiro contato à entrega das
+                        chaves. Conheça os imóveis e fale direto com o Paulo.</p>
+                    <div class="hero__cta">
+                        <a class="btn btn--primary" href="#imoveis">Explorar imóveis</a>
+                        <a class="btn btn--wa" target="_blank" rel="noopener"
+                            href="https://wa.me/5511989753945?text=Ol%C3%A1%20Paulo%2C%20vim%20pelo%20seu%20site%20e%20gostaria%20de%20conversar."><i
+                                class="bi bi-whatsapp" aria-hidden="true"></i> Entre em contato</a>
+                    </div>
+                </div>
+                <div class="hero__photo">
+                    <img src="Imagens/paulo-img.jpg" alt="Paulo Henrique da Silva, corretor de imóveis" width="640"
+                        height="640">
+                    <div class="hero__badge"><strong>Paulo Henrique da Silva</strong>Consultor de Imóveis · +10 anos de
+                        experiência</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Destaques -->
+        <section class="section" aria-labelledby="t-destaques">
+            <div class="container">
+                <div class="section__head">
+                    <span class="eyebrow">Vitrine</span>
+                    <h2 id="t-destaques">Imóveis em destaque</h2>
+                    <p class="lead">Uma seleção de oportunidades para conhecer.</p>
+                </div>
+                <div class="grid" id="destaques"></div>
+            </div>
+        </section>
+
+        <!-- Busca + catálogo -->
+        <section class="section section--soft" id="imoveis" aria-labelledby="t-busca">
+            <div class="container">
+                <div class="section__head">
+                    <span class="eyebrow">Catálogo</span>
+                    <h2 id="t-busca">Encontre o imóvel ideal</h2>
+                    <p class="lead">Filtre por tipo, bairro, valor e dormitórios.</p>
+                </div>
+
+                <p class="notice">Os imóveis exibidos são <strong>exemplos ilustrativos</strong>, mantidos até a
+                    publicação do portfólio real. Valores e disponibilidade não representam oferta.</p>
+
+                <details class="filters" id="filtros" open>
+                    <summary><span><i class="bi bi-sliders" aria-hidden="true"></i> Filtros</span><i
+                            class="bi bi-chevron-down" aria-hidden="true"></i></summary>
+                    <form class="filters__body" id="f-form" role="search" aria-label="Pesquisar imóveis">
+                        <div class="filters__grid">
+                            <div class="field field--wide">
+                                <label for="f-busca">Buscar</label>
+                                <input type="text" id="f-busca" placeholder="Nome, bairro ou referência" autocomplete="off">
+                            </div>
+                            <div class="field">
+                                <label for="f-tipo">Tipo de imóvel</label>
+                                <select id="f-tipo">
+                                    <option value="">Todos</option>
+                                    <option value="apartamento">Apartamento</option>
+                                    <option value="casa">Casa</option>
+                                    <option value="terreno">Terreno</option>
+                                </select>
+                            </div>
+                            <div class="field">
+                                <label for="f-bairro">Bairro</label>
+                                <select id="f-bairro">
+                                    <option value="">Todos</option>
+                                </select>
+                            </div>
+                            <div class="field">
+                                <label for="f-min">Valor mínimo (R$)</label>
+                                <input type="number" id="f-min" min="0" step="10000" inputmode="numeric" placeholder="0">
+                            </div>
+                            <div class="field">
+                                <label for="f-max">Valor máximo (R$)</label>
+                                <input type="number" id="f-max" min="0" step="10000" inputmode="numeric" placeholder="Sem limite">
+                            </div>
+                            <div class="field">
+                                <label for="f-dorm">Dormitórios</label>
+                                <select id="f-dorm">
+                                    <option value="">Qualquer</option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4+">4 ou mais</option>
+                                </select>
+                            </div>
+                            <div class="field">
+                                <label for="f-ordem">Ordenar por</label>
+                                <select id="f-ordem">
+                                    <option value="">Padrão</option>
+                                    <option value="preco_asc">Menor preço</option>
+                                    <option value="preco_desc">Maior preço</option>
+                                    <option value="metros">Maior metragem</option>
+                                </select>
+                            </div>
+                        </div>
+                        <p class="hint" id="f-hint" role="alert"></p>
+                        <div class="filters__actions">
+                            <label class="toggle-fav"><input type="checkbox" id="f-favs"> Mostrar só favoritos (<span
+                                    class="fav-count">0</span>)</label>
+                            <button type="button" class="btn btn--ghost" id="f-limpar">Limpar filtros</button>
+                        </div>
+                    </form>
+                </details>
+
+                <div class="results-bar"><span id="contagem" aria-live="polite"></span></div>
+                <div class="grid" id="resultados"></div>
+            </div>
+        </section>
+
+        <!-- Sobre -->
+        <section class="section" id="sobre" aria-labelledby="t-sobre">
+            <div class="container about">
+                <div class="about__photo">
+                    <img src="Imagens/paulo-img.jpg" alt="Paulo Henrique da Silva" width="640" height="640"
+                        loading="lazy">
+                </div>
+                <div>
+                    <span class="eyebrow">Sobre o corretor</span>
+                    <h2 id="t-sobre">Quem sou eu?</h2>
                     <p>Sou Paulo Henrique da Silva, corretor de imóveis com mais de 10 anos de experiência no mercado
                         imobiliário. Minha missão é encontrar o imóvel perfeito para você e sua família, oferecendo um
                         atendimento personalizado e de qualidade.</p>
@@ -57,460 +190,159 @@
                         consultoria especializada.</p>
                     <p>Conte comigo para negociar os melhores preços, encontrar as melhores localizações e cuidar de
                         toda a documentação com segurança e transparência. Sua satisfação é minha prioridade!</p>
-                </div>
-                <div class="separacao-imagem">
-                    <img src="Imagens/paulo-img.png" alt="Paulo Henrique da Silva">
-                    <h3>Paulo Henrique da Silva</h3>
-                    <p>Consultor de Imóveis</p>
+                    <ul class="facts">
+                        <li><b>Experiência</b>Mais de 10 anos no mercado</li>
+                        <li><b>CRECI</b><span class="ph">[PREENCHER CRECI]</span></li>
+                        <li><b>Região de atuação</b><span class="ph">[PREENCHER REGIÃO]</span></li>
+                    </ul>
                 </div>
             </div>
         </section>
 
-        <section id="imoveis">
+        <!-- Anuncie -->
+        <section class="section section--soft" id="anuncie" aria-labelledby="t-anuncie">
+            <div class="container advertise">
+                <div>
+                    <span class="eyebrow">Para proprietários</span>
+                    <h2 id="t-anuncie">Anuncie seu imóvel</h2>
+                    <p class="lead">Quer vender ou alugar? Conte um pouco sobre o imóvel e o Paulo entra em contato.</p>
+                    <ol class="steps">
+                        <li><strong>Envie os dados básicos</strong><br>Preencha o formulário ou chame no WhatsApp.</li>
+                        <li><strong>Conversa e avaliação</strong><br>O Paulo entra em contato para entender o imóvel.</li>
+                        <li><strong>Divulgação com autorização</strong><br>O imóvel só é publicado com a sua aprovação.</li>
+                    </ol>
+                </div>
+                <div class="form-card">
+                    <form id="form-anuncio" novalidate>
+                        <div class="form-grid">
+                            <div class="field">
+                                <label for="a-nome">Nome *</label>
+                                <input type="text" id="a-nome" name="nome" required autocomplete="name">
+                            </div>
+                            <div class="field">
+                                <label for="a-tel">Telefone / WhatsApp *</label>
+                                <input type="tel" id="a-tel" name="telefone" required autocomplete="tel"
+                                    inputmode="tel" placeholder="(11) 90000-0000">
+                            </div>
+                            <div class="field">
+                                <label for="a-tipo">Tipo de imóvel *</label>
+                                <select id="a-tipo" name="tipo" required>
+                                    <option value="">Selecione</option>
+                                    <option>Apartamento</option>
+                                    <option>Casa</option>
+                                    <option>Terreno</option>
+                                    <option>Outro</option>
+                                </select>
+                            </div>
+                            <div class="field">
+                                <label for="a-fin">Finalidade *</label>
+                                <select id="a-fin" name="finalidade" required>
+                                    <option value="">Selecione</option>
+                                    <option>Venda</option>
+                                    <option>Locação</option>
+                                </select>
+                            </div>
+                            <div class="field">
+                                <label for="a-cidade">Cidade *</label>
+                                <input type="text" id="a-cidade" name="cidade" required autocomplete="address-level2">
+                            </div>
+                            <div class="field">
+                                <label for="a-bairro">Bairro *</label>
+                                <input type="text" id="a-bairro" name="bairro" required>
+                            </div>
+                            <div class="field field--full">
+                                <label for="a-msg">Mensagem (opcional)</label>
+                                <textarea id="a-msg" name="mensagem"></textarea>
+                            </div>
+                            <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off"
+                                aria-hidden="true">
+                        </div>
+                        <p style="margin:var(--s-2) 0;font-size:.85rem;color:var(--c-muted)">Usamos seus dados apenas
+                            para retornar o contato sobre o imóvel.</p>
+                        <button type="submit" class="btn btn--primary btn--block">Enviar dados</button>
+                        <div id="form-status" role="status" aria-live="polite" class="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Depoimentos (placeholders até haver conteúdo real e autorizado) -->
+        <section class="section" id="depoimentos" aria-labelledby="t-dep">
             <div class="container">
-                <h2>Imóveis em Destaque</h2>
-                <div class="row">
-                    <div class="col-md-12">
-                        <div id="carousel-imoveis" class="carousel slide" data-ride="carousel" data-interval="5000">
-
-                            <!-- Indicadores -->
-                            <ol class="carousel-indicators">
-                                <li data-target="#carousel-imoveis" data-slide-to="0" class="active"></li>
-                                <li data-target="#carousel-imoveis" data-slide-to="1"></li>
-                                <li data-target="#carousel-imoveis" data-slide-to="2"></li>
-                            </ol>
-
-                            <div class="carousel-inner">
-                                <div class="carousel-item active">
-                                    <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
-                                        class="carrossel-img d-block w-100" alt="Apartamento Vila Mariana">
-                                    <div class="carousel-caption">
-                                        <h3>Apartamento Vila Mariana</h3>
-                                        <p>Moderno apartamento com 2 suítes, varanda gourmet e lazer completo.
-                                            Localização privilegiada próximo ao metrô.</p>
-                                        <div class="preco">R$ 850.000</div>
-                                    </div>
-                                </div>
-
-                                <div class="carousel-item">
-                                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
-                                        class="carrossel-img d-block w-100" alt="Cobertura Moema">
-                                    <div class="carousel-caption">
-                                        <h3>Cobertura Moema</h3>
-                                        <p>Cobertura luxuosa com vista panorâmica, 3 dormitórios, piscina privativa e
-                                            churrasqueira. O imóvel dos seus sonhos!</p>
-                                        <div class="preco">R$ 1.250.000</div>
-                                    </div>
-                                </div>
-
-                                <!-- Item 3 -->
-                                <div class="carousel-item">
-                                    <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
-                                        class="carrossel-img d-block w-100" alt="Casa Jardim Paulista">
-                                    <div class="carousel-caption">
-                                        <h3>Casa Jardim Paulista</h3>
-                                        <p>Casa térrea em condomínio fechado, quintal amplo com jardim, 4 vagas de
-                                            garagem e área de lazer completa.</p>
-                                        <div class="preco">R$ 980.000</div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <a class="carousel-control-prev" href="#carousel-imoveis" role="button" data-slide="prev">
-                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                                <span class="sr-only">Anterior</span>
-                            </a>
-                            <a class="carousel-control-next" href="#carousel-imoveis" role="button" data-slide="next">
-                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                                <span class="sr-only">Próximo</span>
-                            </a>
-                        </div>
-                    </div>
+                <div class="section__head section__head--center">
+                    <span class="eyebrow">Depoimentos</span>
+                    <h2 id="t-dep">Quem já negociou com o Paulo</h2>
+                    <p class="notice">Conteúdo de exemplo: substituir por depoimentos reais e autorizados.</p>
                 </div>
-            </div>
-            <br><br>
-        </section>
-
-        <section class="busca-inteligente">
-            <div class="container">
-                <h2>BUSCA INTELIGENTE</h2>
-                <p class="text-center mb-5">Encontre o imóvel perfeito com nossa busca inteligente</p>
-
-                <div class="busca-header">
-                    <div class="busca-input">
-                        <input type="text" class="form-control" placeholder="Buscar por nome, localização..."
-                            id="input-busca">
-                    </div>
-                    <div class="ordenar-select">
-                        <select class="form-control" id="ordenar-resultados">
-                            <option value="">Ordenar por</option>
-                            <option value="preco_asc">Menor preço</option>
-                            <option value="preco_desc">Maior preço</option>
-                            <option value="metros">Maior metragem</option>
-                        </select>
-                    </div>
-                </div>
-
-                <div class="row">
-                    <div class="col-md-3">
-                        <div class="filtros-container">
-                            <h3>Filtros</h3>
-
-                            <div class="filtro-grupo">
-                                <h4>Tipo de Imóvel</h4>
-                                <ul class="filtro-opcoes">
-                                    <li>
-                                        <label>
-                                            <input type="checkbox" name="tipo" value="apartamento" checked> Apartamento
-                                        </label>
-                                    </li>
-                                    <li>
-                                        <label>
-                                            <input type="checkbox" name="tipo" value="casa"> Casa
-                                        </label>
-                                    </li>
-                                    <li>
-                                        <label>
-                                            <input type="checkbox" name="tipo" value="terreno"> Terreno
-                                        </label>
-                                    </li>
-                                </ul>
-                            </div>
-
-                            <div class="filtro-grupo">
-                                <h4>Preço</h4>
-                                <ul class="filtro-opcoes">
-                                    <li>
-                                        <label>
-                                            <input type="radio" name="preco" value="0-300000"> Até R$ 300.000
-                                        </label>
-                                    </li>
-                                    <li>
-                                        <label>
-                                            <input type="radio" name="preco" value="300000-600000"> R$ 300.000 - R$
-                                            600.000
-                                        </label>
-                                    </li>
-                                    <li>
-                                        <label>
-                                            <input type="radio" name="preco" value="600000-1000000"> R$ 600.000 - R$
-                                            1.000.000
-                                        </label>
-                                    </li>
-                                    <li>
-                                        <label>
-                                            <input type="radio" name="preco" value="1000000+" checked> Acima de R$
-                                            1.000.000
-                                        </label>
-                                    </li>
-                                </ul>
-                            </div>
-
-                            <div class="filtro-grupo">
-                                <h4>Dormitórios</h4>
-                                <ul class="filtro-opcoes">
-                                    <li>
-                                        <label>
-                                            <input type="checkbox" name="dormitorios" value="1"> 1 dormitório
-                                        </label>
-                                    </li>
-                                    <li>
-                                        <label>
-                                            <input type="checkbox" name="dormitorios" value="2" checked> 2 dormitórios
-                                        </label>
-                                    </li>
-                                    <li>
-                                        <label>
-                                            <input type="checkbox" name="dormitorios" value="3"> 3 dormitórios
-                                        </label>
-                                    </li>
-                                    <li>
-                                        <label>
-                                            <input type="checkbox" name="dormitorios" value="4+"> 4 ou mais
-                                        </label>
-                                    </li>
-                                </ul>
-                            </div>
-
-                            <button class="btn-aplicar-filtros" id="aplicar-filtros">Aplicar Filtros</button>
-                        </div>
-                    </div>
-
-                    <div class="col-md-9">
-                        <div class="resultados-busca" id="resultados-busca">
-                            <!-- Os cards de imóveis serão inseridos aqui via JavaScript -->
-                        </div>
-                    </div>
+                <div class="grid">
+                    <figure class="quote">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                            labore.</p>
+                        <footer><span class="ph">[NOME DO CLIENTE]</span></footer>
+                    </figure>
+                    <figure class="quote">
+                        <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+                            commodo.</p>
+                        <footer><span class="ph">[NOME DO CLIENTE]</span></footer>
+                    </figure>
+                    <figure class="quote">
+                        <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat
+                            nulla.</p>
+                        <footer><span class="ph">[NOME DO CLIENTE]</span></footer>
+                    </figure>
                 </div>
             </div>
         </section>
 
-        <section class="formulario" id="form">
-            <div class="interface">
-                <h2 class="titulo">FALE <span>COMIGO.</span></h2>
-
-                <form action="https://formspree.io/f/xovgbnkz" method="POST" autocomplete="on">
-                    <input class="formulario2" type="text" name="nome" id="nome" placeholder="Seu nome completo:"
-                        required>
-                    <input class="formulario3" type="text" name="email" id="email" placeholder="Seu e-mail:" required>
-                    <input class="formulario4" type="text" name="telefone" id="telefone" placeholder="Seu celular:">
-                    <textarea class="formulario5" name="msg" id="msg" placeholder="Sua mensagem:" required></textarea>
-                    <div class="btn-enviar formulario1"><input type="submit" value="ENVIAR"></div>
-                </form>
-
+        <!-- Contato -->
+        <section class="section section--soft" id="contato" aria-labelledby="t-contato">
+            <div class="container contact">
+                <span class="eyebrow">Contato</span>
+                <h2 id="t-contato">Vamos conversar?</h2>
+                <p class="lead">Tire dúvidas, agende uma visita ou peça uma avaliação. Resposta rápida pelo WhatsApp.
+                </p>
+                <div class="contact__list">
+                    <a class="btn btn--wa" target="_blank" rel="noopener"
+                        href="https://wa.me/5511989753945?text=Ol%C3%A1%20Paulo%2C%20vim%20pelo%20seu%20site%20e%20gostaria%20de%20conversar."><i
+                            class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp</a>
+                    <a class="btn btn--ghost" href="tel:+5511989753945"><i class="bi bi-telephone"
+                            aria-hidden="true"></i> (11) 98975-3945</a>
+                </div>
             </div>
         </section>
-
-
-        <footer id="contato">
-            <div class="separa">
-                <a href="https://wa.me/5511989753945"><button><i class="bi bi-whatsapp"></i></button></a>
-                <a href="https://wa.me/5511989753945"><button><i class="bi bi-envelope"></i></button></a>
-            </div>
-        </footer>
     </main>
 
-    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
-        integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
-        crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"
-        integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49"
-        crossorigin="anonymous"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js"
-        integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy"
-        crossorigin="anonymous"></script>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div>
+                    <h2>Paulo Henrique da Silva</h2>
+                    <p>Consultor de Imóveis<br>CRECI <span class="ph">[PREENCHER CRECI]</span></p>
+                </div>
+                <div>
+                    <h2>Navegação</h2>
+                    <ul>
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#imoveis">Imóveis</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#anuncie">Anuncie seu imóvel</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Contato</h2>
+                    <ul>
+                        <li><a href="https://wa.me/5511989753945" target="_blank" rel="noopener">WhatsApp</a></li>
+                        <li><a href="tel:+5511989753945">(11) 98975-3945</a></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="footer__legal">© <span class="year">2026</span> Paulo Henrique da Silva. Imagens ilustrativas.
+                Valores e disponibilidade sujeitos a confirmação.</p>
+        </div>
+    </footer>
 
-    <script>
-
-        // Menu Hamburguer
-        document.getElementById('hamburger').addEventListener('click', function () {
-            this.classList.toggle('active');
-            document.getElementById('nav-menu').classList.toggle('active');
-        });
-
-        // Fechar menu ao clicar em um link
-        document.querySelectorAll('.nav-menu a').forEach(link => {
-            link.addEventListener('click', () => {
-                document.getElementById('hamburger').classList.remove('active');
-                document.getElementById('nav-menu').classList.remove('active');
-            });
-        });
-
-        // Dados dos imóveis (simulando um banco de dados)
-        const imoveis = [
-            {
-                id: 1,
-                nome: "Apartamento 58 metros",
-                tipo: "apartamento",
-                preco: 450000,
-                dormitorios: 2,
-                metros: 58,
-                cidade: "São Paulo",
-                bairro: "Vila Mariana",
-                descricao: "Apartamento com 58m², 2 dormitórios, sala ampla, cozinha americana e banheiro social. Próximo ao metrô e com fácil acesso às principais vias.",
-                imagem: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
-            },
-            {
-                id: 2,
-                nome: "Casa com Piscina",
-                tipo: "casa",
-                preco: 780000,
-                dormitorios: 3,
-                metros: 120,
-                cidade: "São Paulo",
-                bairro: "Jardins",
-                descricao: "Casa com 3 dormitórios, sendo 1 suíte, sala ampla, cozinha planejada, área de serviço e piscina. Excelente localização.",
-                imagem: "https://images.unsplash.com/photo-1570129477492-45c003edd2be?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
-            },
-            {
-                id: 3,
-                nome: "Terreno Residencial",
-                tipo: "terreno",
-                preco: 250000,
-                dormitorios: 0,
-                metros: 300,
-                cidade: "São Paulo",
-                bairro: "Morumbi",
-                descricao: "Terreno plano, 300m², ótima localização, próximo a comércio e escolas. Ideal para construção de residência.",
-                imagem: "https://images.unsplash.com/photo-1582407947304-fd86f028f716?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
-            },
-            {
-                id: 4,
-                nome: "Apartamento Alto Padrão",
-                tipo: "apartamento",
-                preco: 1200000,
-                dormitorios: 4,
-                metros: 180,
-                cidade: "São Paulo",
-                bairro: "Moema",
-                descricao: "Apartamento de alto padrão com 4 suítes, varanda gourmet, sacada, 3 vagas de garagem. Lazer completo com piscina, salão de festas e academia.",
-                imagem: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
-            },
-            {
-                id: 5,
-                nome: "Casa Compacta",
-                tipo: "casa",
-                preco: 320000,
-                dormitorios: 2,
-                metros: 65,
-                cidade: "São Paulo",
-                bairro: "Tatuapé",
-                descricao: "Casa compacta com 2 dormitórios, sala, cozinha, área de serviço e quintal. Excelente oportunidade para primeiro imóvel.",
-                imagem: "https://images.unsplash.com/photo-1568605114967-8130f3a36994?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
-            },
-            {
-                id: 6,
-                nome: "Terreno Comercial",
-                tipo: "terreno",
-                preco: 550000,
-                dormitorios: 0,
-                metros: 450,
-                cidade: "São Paulo",
-                bairro: "Pinheiros",
-                descricao: "Terreno comercial, 450m², localização privilegiada em área de grande fluxo. Ideal para estabelecimento comercial ou prédio.",
-                imagem: "https://images.unsplash.com/photo-1472289065660-ca3b3040534c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
-            }
-        ];
-
-        // Garantir que o carrossel funcione automaticamente
-        $(document).ready(function () {
-            $('#carousel-imoveis').carousel({
-                interval: 5000,
-                pause: 'hover',
-                ride: 'carousel'
-            });
-
-            // Adicionar evento de clique nas imagens do carrossel
-            $('.carousel-item').click(function () {
-                const nomeImovel = $(this).data('imovel');
-                const preco = $(this).data('preco');
-                const descricao = $(this).find('p').text();
-                abrirWhatsApp(nomeImovel, preco, descricao);
-            });
-
-            // Inicializar a busca inteligente
-            inicializarBuscaInteligente();
-        });
-
-        function abrirWhatsApp(nome, preco, descricao) {
-            const telefone = "5511989753945";
-            const mensagem = `Olá Paulo, estou interessado no ${nome} ${preco}. ${descricao}`;
-            const url = `https://wa.me/${telefone}?text=${encodeURIComponent(mensagem)}`;
-            window.open(url, '_blank');
-        }
-
-        function inicializarBuscaInteligente() {
-            // Exibir todos os imóveis inicialmente
-            exibirImoveis(imoveis);
-
-            // Configurar eventos dos filtros
-            document.getElementById('aplicar-filtros').addEventListener('click', filtrarImoveis);
-            document.getElementById('input-busca').addEventListener('keyup', filtrarImoveis);
-            document.getElementById('ordenar-resultados').addEventListener('change', filtrarImoveis);
-
-            // Aplicar filtros em tempo real quando checkbox/radio mudam
-            const filtros = document.querySelectorAll('input[type="checkbox"], input[type="radio"]');
-            filtros.forEach(filtro => {
-                filtro.addEventListener('change', filtrarImoveis);
-            });
-        }
-
-        function filtrarImoveis() {
-            let imoveisFiltrados = [...imoveis];
-
-            // Filtro por texto de busca
-            const textoBusca = document.getElementById('input-busca').value.toLowerCase();
-            if (textoBusca) {
-                imoveisFiltrados = imoveisFiltrados.filter(imovel =>
-                    imovel.nome.toLowerCase().includes(textoBusca) ||
-                    imovel.descricao.toLowerCase().includes(textoBusca) ||
-                    imovel.bairro.toLowerCase().includes(textoBusca)
-                );
-            }
-
-            // Filtro por tipo de imóvel
-            const tiposSelecionados = Array.from(document.querySelectorAll('input[name="tipo"]:checked')).map(input => input.value);
-            if (tiposSelecionados.length > 0) {
-                imoveisFiltrados = imoveisFiltrados.filter(imovel => tiposSelecionados.includes(imovel.tipo));
-            }
-
-            // Filtro por preço
-            const precoSelecionado = document.querySelector('input[name="preco"]:checked');
-            if (precoSelecionado) {
-                const valorPreco = precoSelecionado.value;
-                if (valorPreco === '0-300000') {
-                    imoveisFiltrados = imoveisFiltrados.filter(imovel => imovel.preco <= 300000);
-                } else if (valorPreco === '300000-600000') {
-                    imoveisFiltrados = imoveisFiltrados.filter(imovel => imovel.preco > 300000 && imovel.preco <= 600000);
-                } else if (valorPreco === '600000-1000000') {
-                    imoveisFiltrados = imoveisFiltrados.filter(imovel => imovel.preco > 600000 && imovel.preco <= 1000000);
-                } else if (valorPreco === '1000000+') {
-                    imoveisFiltrados = imoveisFiltrados.filter(imovel => imovel.preco > 1000000);
-                }
-            }
-
-            // Filtro por dormitórios
-            const dormitoriosSelecionados = Array.from(document.querySelectorAll('input[name="dormitorios"]:checked')).map(input => {
-                if (input.value === '4+') return 4;
-                return parseInt(input.value);
-            });
-
-            if (dormitoriosSelecionados.length > 0) {
-                imoveisFiltrados = imoveisFiltrados.filter(imovel => {
-                    if (dormitoriosSelecionados.includes(4) && imovel.dormitorios >= 4) return true;
-                    return dormitoriosSelecionados.includes(imovel.dormitorios);
-                });
-            }
-
-            // Ordenação
-            const ordenacao = document.getElementById('ordenar-resultados').value;
-            if (ordenacao === 'preco_asc') {
-                imoveisFiltrados.sort((a, b) => a.preco - b.preco);
-            } else if (ordenacao === 'preco_desc') {
-                imoveisFiltrados.sort((a, b) => b.preco - a.preco);
-            } else if (ordenacao === 'metros') {
-                imoveisFiltrados.sort((a, b) => b.metros - a.metros);
-            }
-
-            // Exibir resultados
-            exibirImoveis(imoveisFiltrados);
-        }
-
-        function exibirImoveis(imoveisParaExibir) {
-            const container = document.getElementById('resultados-busca');
-            container.innerHTML = '';
-
-            if (imoveisParaExibir.length === 0) {
-                container.innerHTML = '<p class="text-center w-100">Nenhum imóvel encontrado com os filtros selecionados.</p>';
-                return;
-            }
-
-            imoveisParaExibir.forEach(imovel => {
-                const dormitoriosTexto = imovel.dormitorios === 0 ? 'Terreno' : `${imovel.dormitorios} dormitório(s)`;
-                const card = `
-                    <div class="card-imovel">
-                        <img src="${imovel.imagem}" alt="${imovel.nome}">
-                        <div class="card-content">
-                            <h3>${imovel.nome}</h3>
-                            <div class="card-preco">R$ ${imovel.preco.toLocaleString('pt-BR')}</div>
-                            <div class="card-detalhes">
-                                <span><i class="fas fa-bed"></i> ${dormitoriosTexto}</span>
-                                <span><i class="fas fa-ruler-combined"></i> ${imovel.metros}m²</span>
-                            </div>
-                            <div class="card-detalhes">
-                                <span><i class="fas fa-map-marker-alt"></i> ${imovel.bairro}</span>
-                            </div>
-                            <p class="card-descricao">${imovel.descricao}</p>
-                            <button class="btn-detalhes" onclick="abrirWhatsApp('${imovel.nome}', 'R$ ${imovel.preco.toLocaleString('pt-BR')}', '${imovel.descricao}')">
-                                Ver Detalhes
-                            </button>
-                        </div>
-                    </div>
-                `;
-                container.innerHTML += card;
-            });
-        }
-    </script>
+    <script src="imoveis.js"></script>
+    <script src="paulo.js"></script>
 </body>
 
 </html>
