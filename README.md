@@ -44,7 +44,7 @@ Este repositório reúne vários projetos desenvolvidos em HTML,CSS e JS, cada u
 
 ---
 
-## **[Paulo](https://arthurresendes.github.io/Projetos-FrontEnd/Paulo/index.html)**  
+## **[Consultor de imóveis](https://arthurresendes.github.io/Projetos-FrontEnd/consultor-imovel/index.html)**  
   
 
 ![tech](https://skillicons.dev/icons?i=html,css)  
