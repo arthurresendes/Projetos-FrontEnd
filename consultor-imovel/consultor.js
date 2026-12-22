@@ -1,9 +1,9 @@
 (function () {
   "use strict";
 
-  var TEL = "5511989753945";
-  var FORM_ENDPOINT = "https://formspree.io/f/xovgbnkz";
-  var FAV_KEY = "paulo:favoritos";
+  var TEL = "PREENCHER_NUMERO_COM_DDI";
+  var FORM_ENDPOINT = "https://formspree.io/f/PREENCHER_ID_FORMSPREE";
+  var FAV_KEY = "consultor:favoritos";
   var TIPOS = { apartamento: "Apartamento", casa: "Casa", terreno: "Terreno" };
   var IMOVEIS = window.IMOVEIS || [];
 
@@ -337,13 +337,13 @@
     })[0];
 
     if (!i) {
-      document.title = "Imóvel não encontrado | Paulo Henrique da Silva";
+      document.title = "Imóvel não encontrado | [PREENCHER NOME]";
       root.innerHTML =
         '<div class="empty"><h1>Imóvel não encontrado</h1><p>O link pode estar incorreto ou o imóvel não está mais disponível.</p><a class="btn btn--primary" href="index.html#imoveis">Ver todos os imóveis</a></div>';
       return;
     }
 
-    document.title = i.nome + " em " + i.bairro + " | Paulo Henrique da Silva";
+    document.title = i.nome + " em " + i.bairro + " | [PREENCHER NOME]";
     var desc = $('meta[name="description"]');
     if (desc)
       desc.setAttribute(
@@ -365,7 +365,7 @@
     feats += "<li><b>Referência</b>" + ref(i) + "</li>";
 
     var msg =
-      'Olá Paulo, tenho interesse no imóvel "' +
+      'Olá, tenho interesse no imóvel "' +
       i.nome +
       '" (Ref. ' +
       ref(i) +
@@ -436,7 +436,7 @@
       '<div class="detail__actions">' +
       '<a class="btn btn--wa btn--block" href="' +
       waLink(msg) +
-      '" target="_blank" rel="noopener"><i class="bi bi-whatsapp" aria-hidden="true"></i> Falar com o Paulo</a>' +
+      '" target="_blank" rel="noopener"><i class="bi bi-whatsapp" aria-hidden="true"></i> Falar com o corretor</a>' +
       '<button type="button" class="btn btn--ghost btn--block" data-fav="' +
       i.id +
       '" aria-pressed="' +
@@ -506,13 +506,13 @@
           form.reset();
           say(
             "ok",
-            "Recebemos seus dados! O Paulo entrará em contato em breve.",
+            "Recebemos seus dados! Entraremos em contato em breve.",
           );
         })
         .catch(function () {
           var d = new FormData(form);
           var m =
-            "Olá Paulo, quero anunciar meu imóvel. Nome: " +
+            "Olá, quero anunciar meu imóvel. Nome: " +
             d.get("nome") +
             ". Tipo: " +
             d.get("tipo") +
