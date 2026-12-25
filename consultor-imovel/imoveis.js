@@ -8,7 +8,7 @@ window.IMOVEIS = [
     metros: 58,
     cidade: "Cidade Exemplo",
     bairro: "Bairro Exemplo A",
-    descricao: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    descricao: "Apartamento com ambientes bem distribuídos, boa iluminação e localização conveniente. Descrição de exemplo, a ser substituída pelas informações reais do imóvel.",
     imagem: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2",
     exemplo: true
   },
@@ -21,7 +21,7 @@ window.IMOVEIS = [
     metros: 120,
     cidade: "Cidade Exemplo",
     bairro: "Bairro Exemplo B",
-    descricao: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    descricao: "Casa com espaços confortáveis, boa área útil e localização conveniente. Descrição de exemplo, a ser substituída pelas informações reais do imóvel.",
     imagem: "https://images.unsplash.com/photo-1570129477492-45c003edd2be",
     exemplo: true
   },
@@ -34,7 +34,7 @@ window.IMOVEIS = [
     metros: 300,
     cidade: "Cidade Exemplo",
     bairro: "Bairro Exemplo C",
-    descricao: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    descricao: "Terreno com boa localização e fácil acesso. Descrição de exemplo, a ser substituída pelas informações reais do imóvel.",
     imagem: "https://images.unsplash.com/photo-1582407947304-fd86f028f716",
     exemplo: true
   },
@@ -47,7 +47,7 @@ window.IMOVEIS = [
     metros: 180,
     cidade: "Cidade Exemplo",
     bairro: "Bairro Exemplo D",
-    descricao: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    descricao: "Apartamento com ambientes bem distribuídos, boa iluminação e localização conveniente. Descrição de exemplo, a ser substituída pelas informações reais do imóvel.",
     imagem: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750",
     exemplo: true
   },
@@ -60,7 +60,7 @@ window.IMOVEIS = [
     metros: 65,
     cidade: "Cidade Exemplo",
     bairro: "Bairro Exemplo E",
-    descricao: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    descricao: "Casa com espaços confortáveis, boa área útil e localização conveniente. Descrição de exemplo, a ser substituída pelas informações reais do imóvel.",
     imagem: "https://images.unsplash.com/photo-1568605114967-8130f3a36994",
     exemplo: true
   },
@@ -73,7 +73,7 @@ window.IMOVEIS = [
     metros: 450,
     cidade: "Cidade Exemplo",
     bairro: "Bairro Exemplo F",
-    descricao: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    descricao: "Terreno com boa localização e fácil acesso. Descrição de exemplo, a ser substituída pelas informações reais do imóvel.",
     imagem: "https://images.unsplash.com/photo-1472289065660-ca3b3040534c",
     exemplo: true
   },
@@ -86,7 +86,7 @@ window.IMOVEIS = [
     metros: null,
     cidade: "Cidade Exemplo",
     bairro: "Bairro Exemplo A",
-    descricao: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    descricao: "Apartamento com ambientes bem distribuídos, boa iluminação e localização conveniente. Descrição de exemplo, a ser substituída pelas informações reais do imóvel.",
     imagem: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2",
     destaque: true,
     exemplo: true
@@ -100,7 +100,7 @@ window.IMOVEIS = [
     metros: null,
     cidade: "Cidade Exemplo",
     bairro: "Bairro Exemplo D",
-    descricao: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    descricao: "Apartamento com ambientes bem distribuídos, boa iluminação e localização conveniente. Descrição de exemplo, a ser substituída pelas informações reais do imóvel.",
     imagem: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750",
     destaque: true,
     exemplo: true
@@ -114,7 +114,7 @@ window.IMOVEIS = [
     metros: null,
     cidade: "Cidade Exemplo",
     bairro: "Bairro Exemplo G",
-    descricao: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    descricao: "Casa com espaços confortáveis, boa área útil e localização conveniente. Descrição de exemplo, a ser substituída pelas informações reais do imóvel.",
     imagem: "https://images.unsplash.com/photo-1570129477492-45c003edd2be",
     destaque: true,
     exemplo: true
